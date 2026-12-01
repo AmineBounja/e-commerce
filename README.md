@@ -31,7 +31,7 @@ Application e-commerce full-stack moderne construite avec **Spring Boot 3**, **S
 ## Structure du projet
 
 ```text
-ecommerce-platform-2026/
+e-commerce/
 ├── backend/                  # API REST Spring Boot (Maven)
 │   ├── src/main/java/com/ecommerce/platform/
 │   │   ├── config/           # SecurityConfig & DataSeeder
